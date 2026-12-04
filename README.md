@@ -1,11 +1,12 @@
 # Learning Playwright
 
-A collection of Playwright examples written while learning browser automation with TypeScript.
+A TypeScript learning repository covering Playwright browser automation fundamentals, test annotations, browser configuration, code generation exercises, locators, and navigation.
 
 ## Prerequisites
 
 - Node.js 18 or later
 - npm
+- Playwright browsers
 
 ## Setup
 
@@ -14,152 +15,100 @@ npm install
 npx playwright install
 ```
 
-## Running the tests
+## Running tests
 
-Run the complete Playwright test suite:
+Run the complete test suite:
 
 ```bash
 npx playwright test
 ```
 
-Run a specific test file:
+List the discovered tests without running them:
 
 ```bash
-npx playwright test tests/01_example.spec.ts
-npx playwright test tests/04_tta-verify.spec.ts
+npx playwright test --list
 ```
 
-Run tests in an interactive browser UI:
+Run one test file:
+
+```bash
+npx playwright test tests/01_Playwright_Basics/01_example.spec.ts
+npx playwright test tests/05_Locators_Commands/10_TC_Navigation.spec.ts
+```
+
+Run tests in Playwright UI mode:
 
 ```bash
 npx playwright test --ui
 ```
 
-View the HTML report after a test run:
+Open the latest HTML report:
 
 ```bash
 npx playwright show-report
 ```
 
-## Examples
-
-### 1. Basic Playwright test
-
-[`tests/01_example.spec.ts`](tests/01_example.spec.ts) demonstrates the standard Playwright test API:
-
-- Importing `test` and `expect`
-- Opening a page through the built-in Playwright fixture
-- Navigating to a URL
-- Using a web assertion to verify the page title
-
-```typescript
-import { test, expect } from '@playwright/test';
-
-test('has title', async ({ page }) => {
-  await page.goto('https://playwright.dev/');
-  await expect(page).toHaveTitle(/Playwright/);
-});
-```
-
-### 2. Multiple browser contexts
-
-[`tests/02_Multiple_context.ts`](tests/02_Multiple_context.ts) demonstrates isolated browser sessions:
-
-- Launching Chromium
-- Creating separate browser contexts
-- Opening a page in each context
-- Closing contexts and the browser
-
-```typescript
-import { chromium } from 'playwright';
-
-async function multiUserTest() {
-  const browser = await chromium.launch({ headless: false });
-
-  const adminContext = await browser.newContext();
-  const adminPage = await adminContext.newPage();
-  await adminPage.goto('https://app.vwo.com/login');
-
-  const viewerContext = await browser.newContext();
-  const viewerPage = await viewerContext.newPage();
-  await viewerPage.goto('https://app.vwo.com/login');
-
-  await adminContext.close();
-  await viewerContext.close();
-  await browser.close();
-}
-
-multiUserTest();
-```
-
-Browser contexts are useful for testing users who need independent cookies, storage, and login state.
-
-### 3. Launching a browser and navigating
-
-[`tests/03_normal_pw.ts`](tests/03_normal_pw.ts) demonstrates the basic Playwright lifecycle:
-
-- Launching Chromium
-- Creating a browser context
-- Opening a page
-- Navigating to a website
-- Reading the page title
-- Cleaning up resources in reverse order
-
-```typescript
-import { chromium, Browser, BrowserContext, Page } from 'playwright';
-
-async function run() {
-  const browser: Browser = await chromium.launch({ headless: false });
-  const context: BrowserContext = await browser.newContext();
-  const page: Page = await context.newPage();
-
-  await page.goto('https://example.com');
-  console.log('Title:', await page.title());
-
-  await page.close();
-  await context.close();
-  await browser.close();
-}
-
-run();
-```
-
-### 4. Website navigation test
-
-[`tests/04_tta-verify.spec.ts`](tests/04_tta-verify.spec.ts) demonstrates a Playwright test that navigates to a website:
-
-```typescript
-import { test, expect } from '@playwright/test';
-
-test('Verify theTestingAcadmey works', async ({ page }) => {
-  await page.goto('https://sdet.live');
-});
-```
-
-> **Note:** This example navigates to an external website, so it requires internet access.
-
-## Project configuration
-
-[`playwright.config.ts`](playwright.config.ts) contains the shared test configuration:
-
-- Tests are discovered from the `tests` directory
-- Tests run in parallel
-- Chromium Desktop is enabled as the test project
-- HTML reporting is enabled
-- Traces are collected for the first retry
-- CI runs use retries and one worker
-- `CI=true` prevents use of `test.only`
+Several examples navigate to external websites and require internet access.
 
 ## Repository structure
 
 ```text
 LearningPlaywright4X/
 ├── tests/
-│   ├── 01_example.spec.ts
-│   ├── 02_Multiple_context.ts
-│   ├── 03_normal_pw.ts
-│   └── 04_tta-verify.spec.ts
+│   ├── 01_Playwright_Basics/
+│   ├── 02_Test_Annotations/
+│   ├── 03_Playwright_CodeGen/
+│   ├── 04_BCP_Browser_BrowserContext_Page/
+│   └── 05_Locators_Commands/
 ├── playwright.config.ts
 ├── package.json
-└── tsconfig.json
+├── tsconfig.json
+└── README.md
 ```
+
+## Learning topics
+
+### 1. Playwright basics
+
+[`tests/01_Playwright_Basics/`](tests/01_Playwright_Basics/) includes:
+
+- [Basic page assertion](tests/01_Playwright_Basics/01_example.spec.ts)
+- [Multiple browser contexts](tests/01_Playwright_Basics/02_Multiple_context.ts)
+- [Browser, context, and page lifecycle](tests/01_Playwright_Basics/03_normal_pw.ts)
+- [Website navigation](tests/01_Playwright_Basics/04_tta-verify.spec.ts)
+
+### 2. Test annotations
+
+[`tests/02_Test_Annotations/`](tests/02_Test_Annotations/) demonstrates:
+
+- [Default, skip, fixme, fail, slow, and only annotations](tests/02_Test_Annotations/05_TTA-Annotations.spec.ts)
+- [Test grouping with `test.describe`](tests/02_Test_Annotations/06_TTA-Describe.spec.ts)
+
+> Remove `test.only()` before running or committing the full suite.
+
+### 3. Code generation
+
+[`tests/03_Playwright_CodeGen/07_TTA_CodeGen.spec.ts`](tests/03_Playwright_CodeGen/07_TTA_CodeGen.spec.ts) contains a code-generated login and cart-flow example.
+
+### 4. Browser, browser context, and page
+
+[`tests/04_BCP_Browser_BrowserContext_Page/`](tests/04_BCP_Browser_BrowserContext_Page/) demonstrates:
+
+- [Browser and context lifecycle](tests/04_BCP_Browser_BrowserContext_Page/08_BCP_Example.spec.ts)
+- [Desktop and mobile viewport contexts](tests/04_BCP_Browser_BrowserContext_Page/09_TC_TTAcart_fullHD_iphone.spec.ts)
+
+### 5. Locators and navigation
+
+[`tests/05_Locators_Commands/10_TC_Navigation.spec.ts`](tests/05_Locators_Commands/10_TC_Navigation.spec.ts) demonstrates navigation with custom wait conditions, timeout, and a referrer header.
+
+## Project configuration
+
+[playwright.config.ts](playwright.config.ts) contains the shared configuration:
+
+- The `tests` directory is the test root
+- Tests run in parallel
+- Chromium Desktop is the configured browser project
+- HTML reporting is enabled
+- Traces are collected when a test is retried
+- CI mode retries failed tests twice and uses one worker
+- `CI=true` prevents use of `test.only`
