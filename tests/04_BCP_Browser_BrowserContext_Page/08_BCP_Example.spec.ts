@@ -3,7 +3,7 @@ import {chromium,Browser, BrowserContext,Page} from 'playwright';
 async function run()
 {
     // LEVEL 1 : Launch Browser - heaviest operation, do it once per test suite
-    let browser : Browser = await chromium.launch({headless: false});
+    let browser : Browser = await chromium.launch();
     console.log("Browser Launched", browser);
 
     // LEVEL 2 : Create Browser Context - do it once per test-fresh session
