@@ -81,10 +81,8 @@ LearningPlaywright4X/
 
 [`tests/02_Test_Annotations/`](tests/02_Test_Annotations/) demonstrates:
 
-- [Default, skip, fixme, fail, slow, and only annotations](tests/02_Test_Annotations/05_TTA-Annotations.spec.ts)
+- [Default, skip, fixme, fail, and slow annotations](tests/02_Test_Annotations/05_TTA-Annotations.spec.ts)
 - [Test grouping with `test.describe`](tests/02_Test_Annotations/06_TTA-Describe.spec.ts)
-
-> Remove `test.only()` before running or committing the full suite.
 
 ### 3. Code generation
 

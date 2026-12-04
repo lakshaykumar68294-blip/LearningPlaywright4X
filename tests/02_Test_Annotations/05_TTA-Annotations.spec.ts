@@ -42,9 +42,6 @@ test('full regression report', async () =>
 // Use test.only(...) temporarily to focus a test; remove .only before committing.
 // Runs only this test and skips all other tests in the file. 
 // This is useful for focusing on a specific test during development or debugging.
-test.only('login as Pramod', async ({ page }) => 
-{
-  // only this test runs, everything else in the file is ignored
-});
+//
 
 
