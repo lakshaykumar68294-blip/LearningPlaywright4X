@@ -38,6 +38,11 @@ test('full regression report', async () =>
   console.log(test.info().timeout);   // 90000 instead of 30000
 });
 
+ test('login as Pramod', async ({ page }) =>
+  {
+
+  });
+
 // test.only() -  👇
 // Use test.only(...) temporarily to focus a test; remove .only before committing.
 // Runs only this test and skips all other tests in the file. 
