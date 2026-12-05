@@ -4,12 +4,12 @@ async function run()
 {
     // LEVEL 1 : Launch Browser - heaviest operation, do it once per test suite
     let browser : Browser = await chromium.launch();
-    console.log("Browser Launched", browser);
+    console.log("Browser Launched");
 
     // LEVEL 2 : Create Browser Context - do it once per test-fresh session
     // - isolated cookies, cache, storage, etc
     let context : BrowserContext = await browser.newContext();
-    console.log("Browser Context Created", context);
+    console.log("Browser Context Created");
 
     // LEVEL 3 : Create page - do it once per test - tab in the browser context
     let page : Page =await context.newPage();
