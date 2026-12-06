@@ -34,6 +34,7 @@ Run one test file:
 ```bash
 npx playwright test tests/01_Playwright_Basics/01_example.spec.ts
 npx playwright test tests/05_Locators_Commands/10_TC_Navigation.spec.ts
+npx playwright test tests/05_Locators_Commands/11_Project-vwo.spec.ts
 ```
 
 Run tests in Playwright UI mode:
@@ -98,6 +99,8 @@ LearningPlaywright4X/
 ### 5. Locators and navigation
 
 [`tests/05_Locators_Commands/10_TC_Navigation.spec.ts`](tests/05_Locators_Commands/10_TC_Navigation.spec.ts) demonstrates navigation with custom wait conditions, timeout, and a referrer header.
+
+[`tests/05_Locators_Commands/11_Project-vwo.spec.ts`](tests/05_Locators_Commands/11_Project-vwo.spec.ts) demonstrates locating and filling login form fields, submitting the form, and reading the resulting notification on the VWO login page.
 
 ## Project configuration
 
