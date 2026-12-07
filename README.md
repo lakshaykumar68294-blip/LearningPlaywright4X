@@ -34,7 +34,8 @@ Run one test file:
 ```bash
 npx playwright test tests/01_Playwright_Basics/01_example.spec.ts
 npx playwright test tests/05_Locators_Commands/10_TC_Navigation.spec.ts
-npx playwright test tests/05_Locators_Commands/11_Project-vwo.spec.ts
+npx playwright test tests/05_Locators_Commands/11_Project1-vwo.spec.ts
+npx playwright test tests/05_Locators_Commands/12_Project2-vwo-freetrial.spec.ts
 ```
 
 Run tests in Playwright UI mode:
@@ -100,7 +101,8 @@ LearningPlaywright4X/
 
 [`tests/05_Locators_Commands/10_TC_Navigation.spec.ts`](tests/05_Locators_Commands/10_TC_Navigation.spec.ts) demonstrates navigation with custom wait conditions, timeout, and a referrer header.
 
-[`tests/05_Locators_Commands/11_Project-vwo.spec.ts`](tests/05_Locators_Commands/11_Project-vwo.spec.ts) demonstrates locating and filling login form fields, submitting the form, and reading the resulting notification on the VWO login page.
+- [`11_Project1-vwo.spec.ts`](tests/05_Locators_Commands/11_Project1-vwo.spec.ts) demonstrates filling the VWO login form, submitting it, and reading the resulting error notification.
+- [`12_Project2-vwo-freetrial.spec.ts`](tests/05_Locators_Commands/12_Project2-vwo-freetrial.spec.ts) demonstrates entering an invalid email on the VWO free-trial form and checking its validation message.
 
 ## Project configuration
 
