@@ -79,6 +79,11 @@ LearningPlaywright4X/
 - [Browser, context, and page lifecycle](tests/01_Playwright_Basics/03_normal_pw.ts)
 - [Website navigation](tests/01_Playwright_Basics/04_tta-verify.spec.ts)
 
+The diagram below compares Selenium and Playwright's browser automation models,
+features, and typical use cases.
+
+![Selenium and Playwright comparison](tests/01_Playwright_Basics/selenium%20VS%20playwright.png)
+
 ### 2. Test annotations
 
 [`tests/02_Test_Annotations/`](tests/02_Test_Annotations/) demonstrates:
@@ -103,6 +108,23 @@ LearningPlaywright4X/
 
 - [`11_Project1-vwo.spec.ts`](tests/05_Locators_Commands/11_Project1-vwo.spec.ts) demonstrates filling the VWO login form, submitting it, and reading the resulting error notification.
 - [`12_Project2-vwo-freetrial.spec.ts`](tests/05_Locators_Commands/12_Project2-vwo-freetrial.spec.ts) demonstrates entering an invalid email on the VWO free-trial form and checking its validation message.
+
+#### Choosing a locator
+
+CSS selectors are concise and readable for direct targeting; XPath is useful
+when a locator needs text matching or more complex DOM traversal. Prefer stable
+attributes and relative XPath expressions over brittle positional or
+document-root paths.
+
+![CSS selectors compared with XPath](tests/05_Locators_Commands/CSS-selector%20vs%20Xpath.png)
+
+![Relative XPath compared with absolute XPath](tests/05_Locators_Commands/Absolute-vs-Relative-Xpath.png)
+
+Use these quick references when writing locator expressions:
+
+![CSS selector cheatsheet](tests/05_Locators_Commands/CSS-Selector-cheatsheet.png)
+
+![XPath cheatsheet](tests/05_Locators_Commands/X-path-cheatsheet.png)
 
 ## Project configuration
 
