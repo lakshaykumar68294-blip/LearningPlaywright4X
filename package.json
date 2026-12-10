@@ -18,6 +18,10 @@
   "homepage": "https://github.com/lakshaykumar68294-blip/LearningPlaywright4X#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11"
+    "@types/node": "^26.6.11",
+    "allure-playwright": "^3.16.0"
+  },
+  "dependencies": {
+    "allure-commandline": "^2.46.2"
   }
 }
