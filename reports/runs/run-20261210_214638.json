@@ -1,0 +1,6 @@
+{
+  "runId": "20261210_214638",
+  "tests": {
+    "chromium › 01_Playwright_Basics\\04_tta-verify.spec.ts › Verify theTestingAcadmey works": "passed"
+  }
+}

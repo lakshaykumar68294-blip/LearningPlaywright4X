@@ -1,0 +1,6 @@
+{
+  "runId": "20261210_223127",
+  "tests": {
+    "chromium › 05_Locators_Commands\\12_Project2-vwo-freetrial.spec.ts › Verify The email address you entered is incorrect is visible": "passed"
+  }
+}
