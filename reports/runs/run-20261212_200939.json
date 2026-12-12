@@ -1,0 +1,6 @@
+{
+  "runId": "20261212_200939",
+  "tests": {
+    "chromium › 06_Playwright_Default_locators\\17_TTA-Cart-login.spec.ts › Verify error message on TTA Cart": "failed"
+  }
+}

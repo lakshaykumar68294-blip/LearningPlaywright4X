@@ -1,0 +1,6 @@
+{
+  "runId": "20261212_130653",
+  "tests": {
+    "chromium › 06_Playwright_Default_locators\\15_PW-locator.spec.ts › Verify the Wingify login page": "passed"
+  }
+}

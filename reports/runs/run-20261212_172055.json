@@ -1,0 +1,27 @@
+{
+  "runId": "20261212_172055",
+  "tests": {
+    "chromium › 02_Test_Annotations\\05_TTA-Annotations.spec.ts › checkout with PayPal": "skipped",
+    "chromium › 02_Test_Annotations\\05_TTA-Annotations.spec.ts › upload 2GB file": "skipped",
+    "chromium › 02_Test_Annotations\\05_TTA-Annotations.spec.ts › cart total is wrong, BUG-451": "failed",
+    "chromium › 02_Test_Annotations\\05_TTA-Annotations.spec.ts › full regression report": "passed",
+    "chromium › 02_Test_Annotations\\05_TTA-Annotations.spec.ts › Verify": "passed",
+    "chromium › 02_Test_Annotations\\05_TTA-Annotations.spec.ts › login as Pramod": "passed",
+    "chromium › 01_Playwright_Basics\\01_example.spec.ts › has title": "passed",
+    "chromium › 02_Test_Annotations\\06_TTA-Describe.spec.ts › Login Scenarios › checkout page": "skipped",
+    "chromium › 02_Test_Annotations\\06_TTA-Describe.spec.ts › Login Scenarios › checkout Page": "skipped",
+    "chromium › 02_Test_Annotations\\06_TTA-Describe.spec.ts › Login Scenarios › Valid login credentials": "passed",
+    "chromium › 02_Test_Annotations\\06_TTA-Describe.spec.ts › Login Scenarios › In-Valid login credentials": "passed",
+    "chromium › 03_Playwright_CodeGen\\07_TTA_CodeGen.spec.ts › Verify whether TTA cart heading  is visible on new page after login ": "passed",
+    "chromium › 05_Locators_Commands\\10_TC_Navigation.spec.ts › Verify the page loaded": "passed",
+    "chromium › 04_BCP_Browser_BrowserContext_Page\\09_TC_TTAcart_fullHD_iphone.spec.ts › TC with full HD resolution": "passed",
+    "chromium › 01_Playwright_Basics\\04_tta-verify.spec.ts › Verify theTestingAcadmey works": "passed",
+    "chromium › 04_BCP_Browser_BrowserContext_Page\\09_TC_TTAcart_fullHD_iphone.spec.ts › Mobile Context": "passed",
+    "chromium › 05_Locators_Commands\\12_Project2-vwo-freetrial.spec.ts › Verify The email address you entered is incorrect is visible": "passed",
+    "chromium › 05_Locators_Commands\\14_Project4-LoginUI-selector.spec.ts › Click on Login to Practice Account": "passed",
+    "chromium › 05_Locators_Commands\\13_Project3-cura-health.spec.ts › Verify Make Appointment is visible": "passed",
+    "chromium › 05_Locators_Commands\\11_Project1-vwo.spec.ts › Verify the error message in wingify Login page": "passed",
+    "chromium › 06_Playwright_Default_locators\\16_PW-locator-CURA.spec.ts › test": "passed",
+    "chromium › 06_Playwright_Default_locators\\15_PW-locator-Wingify.spec.ts › Verify the Wingify login page": "failed"
+  }
+}
