@@ -1,0 +1,6 @@
+{
+  "runId": "20261212_204955",
+  "tests": {
+    "chromium › 06_Playwright_Default_locators\\17_PW-locator-TTACart.spec.ts › TTA Cart locked_out_user @epic": "passed"
+  }
+}
