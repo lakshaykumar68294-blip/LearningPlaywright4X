@@ -22,8 +22,10 @@ jobs:
         run: npx playwright install --with-deps
       - name: Run Playwright setup
         run: npx playwright test --grep "setup"
+      - name: Run dashboard tests
+        run: npx playwright test tests/07_Session_Storage/18_TestWingifyDashboard.spec.ts
       - name: Run Playwright tests
-        run: npx playwright test
+        run: npx playwright test --grep-invert "setup|[Dd]ashboard"
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
