@@ -1,4 +1,4 @@
-import {chromium} from '@playwright/test';
+import {chromium,test as setup} from '@playwright/test';
 import dotenv from 'dotenv';
 import * as path from 'path';   // add this with your other imports at the top
 
@@ -40,4 +40,13 @@ async function saveSession()
     await browser.close();
 } 
 
-saveSession();
+//saveSession();
+ setup('setup login', async ({ page, context }) => {
+  await page.goto('https://app.wingify.com/#/login');
+  await page.fill('#login-username', process.env.VWO_USER!);
+  await page.fill('#login-password', process.env.VWO_PASSWORD!);
+  await page.click('#js-login-btn');
+  await page.waitForURL(/#\/(dashboard|home)/, { timeout: 15000 });
+
+  await context.storageState({ path: './user-session.json' });
+});
