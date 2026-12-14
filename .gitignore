@@ -11,3 +11,4 @@ node_modules/
 /playwright/.auth/
 .vercel
 .env
+/user-session.json
