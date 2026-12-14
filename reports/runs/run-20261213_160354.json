@@ -1,6 +1,0 @@
-{
-  "runId": "20261213_160354",
-  "tests": {
-    "chromium › 05_Locators_Commands\\11_Project1-vwo.spec.ts › Verify the error message in wingify Login page": "passed"
-  }
-}

@@ -1,6 +1,0 @@
-{
-  "runId": "20261213_184332",
-  "tests": {
-    "chromium › 07_Session_Storage\\18_TestWingifyDashboard.spec.ts › Go directly to Dashboard- Test1": "failed"
-  }
-}
