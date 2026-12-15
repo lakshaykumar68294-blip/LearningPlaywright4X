@@ -31,9 +31,4 @@ test("TTA Cart locked_out_user",async({page})=>{
     // await page.getByRole('textbox',{name:'Username'}).fill('locked_out_user');
     // await page.getByRole('textbox',{name:'Password'}).fill('tta_secret');
     // await page.getByRole('button',{name:'Login'}).click();
-
-
-
-
-
 });
