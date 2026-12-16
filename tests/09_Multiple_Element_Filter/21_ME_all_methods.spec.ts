@@ -17,6 +17,7 @@ test('Basic Verify how to handle multiple elements',async({page})=>{
             if(linkText === "Forgotten Password")
                 {
                     await page.getByText(linkText).first().click();
+                    // this will click "Forgotten Password"
                 }
         }  
 
@@ -24,6 +25,8 @@ test('Basic Verify how to handle multiple elements',async({page})=>{
       for(const links of  rightPanelLinks_all )
         {
             console.log(await links.getAttribute('href'));
+            // this will give value of href attribute of all 13 items like #login,#register,#forgotten-password....
+
         }
 // NOTE : 👇
 // Whenever you want to access and locate multiple don't forget to use .all(),.allInnerTexts(),

@@ -3,7 +3,10 @@ import dotenv from 'dotenv';
 import * as path from 'path';   // add this with your other imports at the top
 
 dotenv.config({ path: path.resolve(__dirname, '../../.env') });
-//Loads .env file contents into process.env by default.
+//dotenv.config() opens the .env file, reads the values such as the username and password from it ,
+//  and loads them into process.env 
+// .env is the file name, and dotenv is the package that reads it.
+
 
 function requireEnv(name:string) : string
 {
