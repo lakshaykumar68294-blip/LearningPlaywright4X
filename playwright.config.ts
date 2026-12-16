@@ -38,7 +38,7 @@ export default defineConfig({
     screenshot: 'on',
     video:'on',
 
-    headless :false,
+    headless :true,
   },
 
   /* Configure projects for major browsers */
