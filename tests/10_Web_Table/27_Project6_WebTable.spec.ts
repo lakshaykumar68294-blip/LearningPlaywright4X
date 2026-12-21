@@ -9,6 +9,9 @@ test('Find Luca Greco on Page 2',async({page})=>{
    const role = await name.locator('td').nth(2).textContent();
    const mail= await name.locator('td').nth(3).textContent();
 
+   expect(role?.trim()).toBe('SDET');
+   expect(mail?.trim()).toBe('luca@tta.dev');
+
    console.log(role);
    console.log(mail);
 
